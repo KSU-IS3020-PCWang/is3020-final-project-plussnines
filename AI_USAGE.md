@@ -1,25 +1,8 @@
-# AI Improvement Record
+# AI Usage
 
-## Original Development
+The Student Assignment Tracker was an AI-assisted collaboration between Phil Asamoah and ChatGPT.
 
-Explain how you developed the original version and describe any AI assistance used before the first required commit. AI use during this stage should be minimal.
+- **Phil Asamoah** defined the requirements for a menu-driven tracker that adds and lists assignments, saves and reloads them from CSV, and uses 5 to 10 meaningful functions along with user input, conditionals, loops, and collections.
+- **ChatGPT** implemented the Python program based on those requirements, added input validation and due-date sorting, tested the command-line flows, and helped document the application.
 
-## AI Tools Used
-
-List each AI tool used while improving the application.
-
-## Improvements Requested
-
-Describe the important prompts or requests you gave the AI. Do not paste a complete chat transcript.
-
-## Changes Accepted
-
-For each major accepted change, explain what changed, why you accepted it, and how you verified that you understood it.
-
-## Changes Rejected or Revised
-
-Describe any AI suggestion you rejected or modified and explain why.
-
-## What I Learned
-
-Explain what you learned by reviewing and applying the AI-assisted improvements.
+The GitHub repository contains the Part 2 initial setup commit. This package contains the AI-assisted working implementation. There was no separate working baseline committed before this AI-assisted implementation.
